@@ -9,12 +9,12 @@ managed:
   - amount: US$1 million
     title: Climate and health research portfolio
     funder: Global Affairs Canada, USAID and the WHO Alliance
-    role: Daily management and Co-Investigator, icddr,b
+    role: Co-Investigator, icddr,b
     note: Briefing papers and health facility vulnerability maps for decision-makers
   - amount: US$500,000
     title: Humanitarian Pooled Fund
     funder: Save the Children
-    role: Manager
+    role: Technical Specialist
     note: Trigger-based anticipatory action
   - amount: US$500,000
     title: Disaster risk and climate adaptation studies
@@ -28,23 +28,23 @@ won:
     title: Case Study Dissemination Stipend
     funder: Global Forum on Humanitarian Health Research
     url: https://insights.crdfglobal.org/gfh2r
-    amount: ""
+    amount: "10k USD"
     note: Measured and mapped heatwave exposure from Earth observation data
   - year: 2024
     title: Humanitarian Wayfinders Grant
     funder: NASA Lifelines
     url: https://nasalifelines.org/programs/humanitarian-wayfinders/
-    amount: ""
+    amount: "25k USD"
     note: Co-PI. Applied NASA Earth observation data to humanitarian decisions in Bangladesh
   - year: 2022
     title: Data Maturity Booster Grant
     funder: Patrick J. McGovern Foundation
     url: https://www.mcgovern.org/
-    amount: ""
+    amount: "15k USD"
     note: Detected methane over Bangladesh with satellite data and machine learning
   - year: 2018
     title: Social Business Incubator Fund
     funder: Blue Gold
     url: https://sunfarm.netlify.app
-    amount: ""
+    amount: "5k USD"
     note: Seed money for SunFarm, a social enterprise that makes sunflower oil with farmers on saline land
