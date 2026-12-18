@@ -18,7 +18,7 @@ layout: null
 <meta property="og:image" content="{{ site.url }}/assets/photos/gee-talk-uiu.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v={{ site.time | date: "%Y%m%d%H%M%S" }}">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -197,6 +197,6 @@ layout: null
 <footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ p.name }}. Views are my own.</span><a href="#about">Back to top</a></div></footer>
 
 <dialog id="viewer" aria-label="Enlarged picture"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt=""><div><p></p><button id="prev" aria-label="Previous"><svg class="ic"><use href="#i-left"/></svg></button><button id="next" aria-label="Next"><svg class="ic"><use href="#i-right"/></svg></button><button id="close" aria-label="Close"><svg class="ic"><use href="#i-close"/></svg></button></div></dialog>
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v={{ site.time | date: "%Y%m%d%H%M%S" }}"></script>
 </body>
 </html>
