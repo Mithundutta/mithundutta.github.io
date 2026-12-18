@@ -189,7 +189,7 @@ layout: null
         <p class="social"><a href="mailto:{{ p.email }}" aria-label="Email" title="Email"><svg><use href="#b-mail"/></svg></a>{% for l in p.links %}<a href="{{ l.url }}" aria-label="{{ l.name }}" title="{{ l.name }}"><svg><use href="#b-{{ l.icon }}"/></svg></a>{% endfor %}</p>
         <p class="go"><button class="btn mint" data-copy="{{ p.email }}">Copy email address</button></p>
       </div>
-      <figure><iframe title="Map of {{ p.location }}" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox={{ p.map.lon | minus: 0.09 }}%2C{{ p.map.lat | minus: 0.055 }}%2C{{ p.map.lon | plus: 0.09 }}%2C{{ p.map.lat | plus: 0.055 }}&amp;layer=mapnik&amp;marker={{ p.map.lat }}%2C{{ p.map.lon }}"></iframe><figcaption>{{ p.location }}</figcaption></figure>
+      <figure><a class="where" href="https://www.openstreetmap.org/?mlat={{ p.map.lat }}&amp;mlon={{ p.map.lon }}#map=11/{{ p.map.lat }}/{{ p.map.lon }}" aria-label="{{ p.location }}, open in OpenStreetMap"><span><img src="assets/bangladesh.svg" width="470" height="396" alt=""><i style="left:{{ p.map.lon | minus: 86 | times: 11.69 }}%;top:{{ 26.95 | minus: p.map.lat | times: 15.15 }}%"><b>{{ p.location | split: "," | first }}</b></i></span></a></figure>
     </div>
   </div>
 </section>
