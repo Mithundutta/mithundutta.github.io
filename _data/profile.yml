@@ -1,0 +1,28 @@
+# WHO YOU ARE: the top of the page and the contact section
+name: Mithun Dutta
+tagline: Anticipatory Action Specialist
+email: mithundm23@gmail.com
+location: Dhaka, Bangladesh
+photo: assets/portrait.jpg
+cv: assets/cv/Mithun_Dutta_CV.pdf
+
+headline: I’m a remote sensing data enthusiast, passionate about learning advanced image processing techniques to reveal the unseen
+about:
+  - Mithun Dutta is a Technical Specialist in Anticipatory Action and Climate Resilience at Save the Children in Bangladesh. He designs multi-hazard anticipatory action systems that protect communities from floods, cyclones, heatwaves and landslides, and brings scientific forecasts into humanitarian decisions.
+  - Before this, he worked on climate, public health and vulnerability at icddr,b. He works with government agencies, meteorological institutions and humanitarian partners to bridge science, policy and community action.
+
+numbers:
+  - {label: Applied experience, value: 7+ years}
+  - {label: Current programme, value: €3 million}
+  - {label: Grants and awards, value: "4"}
+  - {label: Publications, value: "4"}
+  - {label: Children reached with early warning and forecasting (approx.), value: "15,000+"}
+
+links:
+  - {name: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/mithundutta2357"}
+  - {name: ResearchGate, icon: researchgate, url: "https://www.researchgate.net/profile/Mithun-Dutta-3"}
+  - {name: ORCID, icon: orcid, url: "https://orcid.org/0000-0003-3492-7878"}
+  - {name: GitHub, icon: github, url: "https://github.com/Mithundutta"}
+
+# The small map at the bottom. It shows the city, not a home or office address.
+map: {lat: 23.7925, lon: 90.4078}

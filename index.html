@@ -1,0 +1,202 @@
+---
+layout: null
+---
+{%- assign p = site.data.profile -%}
+{%- assign m = site.data.metclub -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ p.name }} | Anticipatory action and early warning</title>
+<meta name="description" content="{{ p.name }} is an anticipatory action specialist working on impact-based early warning and remote sensing in Bangladesh. Education, grants, experience, publications, maps and the MET Club.">
+<link rel="canonical" href="{{ site.url }}/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{ p.name }}">
+<meta property="og:description" content="{{ p.tagline }}">
+<meta property="og:url" content="{{ site.url }}/">
+<meta property="og:image" content="{{ site.url }}/assets/photos/gee-talk-uiu.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-4M12 16V6M17 16v-7"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-1.500-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500c-3-.5-6 0-8 1.500Zm0 0v14.500"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.200"/><path d="M3 19c.5-3.500 3-5 6-5s5.500 1.500 6 5M15.500 5.200a3.200 3.200 0 0 1 0 5.600M18 14.500c1.800.8 2.800 2.300 3 4.500"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21c4.500-5 6.500-8 6.500-11a6.500 6.500 0 0 0-13 0c0 3 2 6 6.500 11Z"/><circle cx="12" cy="10" r="2.300"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6ZM14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15ZM10 21h4"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11ZM9 14.500a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="i-sat" viewBox="0 0 24 24"><path d="m9 9 6 6M10.500 7.500l3-3 6 6-3 3a4.200 4.200 0 0 1-6-6ZM7.500 10.500l-3 3M4 17a3 3 0 0 0 3 3M4 13.500A6.500 6.500 0 0 0 10.500 20"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20C6 15.500 3.500 12.500 3.500 9.200A4.300 4.300 0 0 1 12 7.500a4.300 4.300 0 0 1 8.500 1.700C20.500 12.500 18 15.500 12 20Z"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="b-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+  <symbol id="b-researchgate" viewBox="0 0 24 24"><path d="M19.586 0c-.818 0-1.508.19-2.073.565-.563.377-.97.936-1.213 1.68a3.193 3.193 0 0 0-.112.437 8.365 8.365 0 0 0-.078.53 9 9 0 0 0-.05.727c-.01.282-.013.621-.013 1.016a31.121 31.123 0 0 0 .014 1.017 9 9 0 0 0 .05.727 7.946 7.946 0 0 0 .077.53h-.005a3.334 3.334 0 0 0 .113.438c.245.743.65 1.303 1.214 1.68.565.376 1.256.564 2.075.564.8 0 1.536-.213 2.105-.603.57-.39.94-.916 1.175-1.65.076-.235.135-.558.177-.93a10.9 10.9 0 0 0 .043-1.207v-.82c0-.095-.047-.142-.14-.142h-3.064c-.094 0-.14.047-.14.141v.956c0 .094.046.14.14.14h1.666c.056 0 .084.03.084.086 0 .36 0 .62-.036.865-.038.244-.1.447-.147.606-.108.385-.348.664-.638.876-.29.212-.738.35-1.227.35-.545 0-.901-.15-1.21-.353-.306-.203-.517-.454-.67-.915a3.136 3.136 0 0 1-.147-.762 17.366 17.367 0 0 1-.034-.656c-.01-.26-.014-.572-.014-.939a26.401 26.403 0 0 1 .014-.938 15.821 15.822 0 0 1 .035-.656 3.19 3.19 0 0 1 .148-.76 1.89 1.89 0 0 1 .742-1.01c.344-.244.593-.352 1.137-.352.508 0 .815.096 1.144.303.33.207.528.492.764.925.047.094.111.118.198.07l1.044-.43c.075-.048.09-.115.042-.199a3.549 3.549 0 0 0-.466-.742 3 3 0 0 0-.679-.607 3.313 3.313 0 0 0-.903-.41A4.068 4.068 0 0 0 19.586 0zM8.217 5.836c-1.69 0-3.036.086-4.297.086-1.146 0-2.291 0-3.007-.029v.831l1.088.2c.744.144 1.174.488 1.174 2.264v11.288c0 1.777-.43 2.12-1.174 2.263l-1.088.2v.832c.773-.029 2.12-.086 3.465-.086 1.29 0 2.951.057 3.667.086v-.831l-1.49-.2c-.773-.115-1.174-.487-1.174-2.264v-4.784c.688.057 1.29.057 2.206.057 1.748 3.123 3.41 5.472 4.355 6.56.86 1.032 2.177 1.691 3.839 1.691.487 0 1.003-.086 1.318-.23v-.744c-1.031 0-2.063-.716-2.808-1.518-1.26-1.376-2.95-3.582-4.355-6.074 2.32-.545 4.04-2.722 4.04-4.9 0-3.208-2.492-4.698-5.758-4.698zm-.515 1.29c2.406 0 3.839 1.26 3.839 3.552 0 2.263-1.547 3.782-4.097 3.782-.974 0-1.404-.03-2.063-.086v-7.19c.66-.059 1.547-.059 2.32-.059z"/></symbol>
+  <symbol id="b-orcid" viewBox="0 0 24 24"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></symbol>
+  <symbol id="b-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="b-mail" viewBox="0 0 24 24"><path d="M2 5h20v14H2Zm2.500 2L12 13l7.500-6Zm15.500 2.200-8 6.300-8-6.300V17h16Z"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#about">Skip to content</a>
+<header class="top">
+  <div class="bar" id="progress"></div>
+  <div class="wrap">
+    <a class="brand" href="#about"><img src="{{ p.photo }}" alt="" width="702" height="878"><span>{{ p.name }}<small>{{ p.tagline }}</small></span></a>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="ic"><use href="#i-menu"/></svg></button>
+    <nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#education">Education</a><a href="#grants">Grants</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#interests">Interests</a><a href="#maps">Maps</a><a href="#skills">Skills</a><a href="#met-club">MET Club</a><a href="#photos">Photos</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <div class="hero">
+      <img class="round" src="{{ p.photo }}" alt="{{ p.name }} speaking at a workshop in Dhaka" width="702" height="878">
+      <div>
+        <h1>{{ p.headline }}</h1>
+        {% for a in p.about %}<p>{{ a }}</p>{% endfor %}
+        <p class="go"><a class="btn dark" href="{{ p.cv }}">Download CV</a>{% for l in p.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
+      </div>
+    </div>
+    <dl class="tiles">{% for n in p.numbers %}<div><dt>{{ n.label }}</dt><dd>{{ n.value }}</dd></div>{% endfor %}</dl>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="two">{% for e in site.data.education %}
+      <article class="rise edu"><p class="soft">{{ e.years }}</p><h3>{{ e.degree }}</h3><p>{{ e.place }}</p><p class="soft">Thesis: <em>{{ e.thesis }}</em></p></article>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="grants" class="night">
+  <div class="wrap">
+    <h2>Grants and funding</h2>
+    <h3 class="sub">Programmes and portfolios I lead or manage</h3>
+    <ul class="money">{% for g in site.data.grants.managed %}
+      <li class="rise"><strong>{{ g.amount }}</strong><b>{{ g.title }}</b><span>{{ g.funder }}</span><span class="role">{{ g.role }}</span><p>{{ g.note }}</p></li>{% endfor %}
+    </ul>
+    <h3 class="sub">Grants and awards I have won</h3>
+    <ol class="won">{% for g in site.data.grants.won %}
+      <li class="rise"><i>{{ g.year }}</i><b>{{ g.title }}</b>{% if g.amount != "" %}<strong>{{ g.amount }}</strong>{% endif %}<a href="{{ g.url }}">{{ g.funder }}</a><p>{{ g.note }}</p></li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Professional experience</h2>{% for j in site.data.experience %}
+    <article class="job rise">
+      <header><h3><a href="{{ j.url }}">{{ j.place }}</a></h3></header>
+      <div class="in">
+        <p class="unit">{{ j.unit }}, {{ j.years }}</p>
+        <ol class="path">{% for r in j.roles %}<li{% if r.now %} class="now"{% endif %}><b>{{ r.title }}</b><span>{{ r.dates }}</span>{% if r.now %}<em>Current role</em>{% endif %}</li>{% endfor %}</ol>
+        <h4>Responsibilities</h4>
+        <div class="acc">{% for w in j.work %}
+          <details><summary><svg class="ic"><use href="#i-{{ w.icon }}"/></svg><span>{{ w.title }}</span></summary><ul>{% for x in w.points %}<li>{{ x }}</li>{% endfor %}</ul></details>{% endfor %}
+        </div>
+      </div>
+    </article>{% endfor %}
+  </div>
+</section>
+
+<section id="projects" class="bleed">
+  <div class="wrap">
+    <h2>Research projects</h2>
+    <div class="chips" data-for="projlist" role="group" aria-label="Filter projects"><button data-f="all" aria-pressed="true">All projects</button><button data-f="international" aria-pressed="false">International research</button><button data-f="national" aria-pressed="false">National consultancy</button></div>
+  </div>
+  <div class="strip cards" data-speed="30" data-label="projects"><ul id="projlist">{% for x in site.data.projects %}
+    <li data-type="{{ x.type }}"><article><img src="assets/{{ x.pic }}" alt=""><div><span class="tag">{{ x.role }}</span><h3>{{ x.title }}</h3><p>{{ x.funder }}</p><p class="soft">{{ x.dates }}</p>{% if x.url %}<a href="{{ x.url }}">See more</a>{% endif %}</div></article></li>{% endfor %}
+  </ul></div>
+</section>
+
+<section id="publications" class="bleed pale">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <div class="chips" data-for="publist" role="group" aria-label="Filter publications"><button data-f="all" aria-pressed="true">All</button><button data-f="article" aria-pressed="false">Journal articles</button><button data-f="chapter" aria-pressed="false">Book chapters</button><button data-f="conference" aria-pressed="false">Conference papers</button><button data-f="review" aria-pressed="false">Under review</button><button data-f="brief" aria-pressed="false">Briefs</button></div>
+  </div>
+  <div class="strip cards papers" data-speed="-26" data-label="publications"><ul id="publist">{% for x in site.data.publications %}
+    <li data-type="{{ x.type }}"><article><img src="assets/{{ x.pic }}" alt=""><div><span class="tag">{{ x.year }}</span><h3>{{ x.title }}</h3><p>{{ x.authors }}</p><p class="soft">{{ x.where }}</p>{% if x.url %}<a href="{{ x.url }}">Read it</a>{% endif %}</div></article></li>{% endfor %}
+  </ul></div>
+</section>
+
+<section id="interests">
+  <div class="wrap">
+    <h2>Research interests</h2>
+    <p class="big">{{ site.data.interests.intro }}</p>
+    <ul class="themes">{% for t in site.data.interests.themes %}
+      <li class="rise"><svg class="ic"><use href="#i-{{ t.icon }}"/></svg><div><h3>{{ t.title }}</h3><p>{{ t.text }}</p><p class="terms">{% for w in t.terms %}<span>{{ w }}</span>{% endfor %}</p></div></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section id="maps" class="bleed pale">
+  <div class="wrap"><h2>Maps from my remote sensing work</h2><p class="lead">Point at the strip to stop it, swipe or drag it, and select a map to enlarge it.</p></div>
+  <div class="strip" data-speed="34" data-label="maps"><ul>{% for x in site.data.maps %}<li><figure><button class="shot"><img src="assets/maps/{{ x.file }}" alt="Map: {{ x.caption | escape }}"></button><figcaption>{{ x.caption }}</figcaption></figure></li>{% endfor %}</ul></div>
+  <div class="wrap"><div class="app rise">
+    <img src="assets/maps/app-no2.jpg" width="1200" height="800" alt="Earth Engine app showing nitrogen dioxide over Bangladesh, highest around Dhaka">
+    <div><h3>Live app: weekly nitrogen dioxide over Bangladesh</h3><p class="soft">Google Earth Engine, Sentinel-5P. Built at icddr,b.</p></div>
+    <a class="btn dark" href="https://mithundm23.users.earthengine.app/view/no2-concentration">Open the app</a>
+  </div></div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills and training</h2>
+    <div class="two skills">{% for s in site.data.skills.skills %}
+      <article class="rise s{{ forloop.index }}"><header><svg class="ic"><use href="#i-{{ s.icon }}"/></svg><h3>{{ s.name }}</h3></header><ul>{% for x in s.items %}<li>{{ x }}</li>{% endfor %}</ul></article>{% endfor %}
+    </div>
+    <ul class="two train">{% for t in site.data.skills.training %}<li class="rise"><b>{{ t.title }}</b><span class="soft">{{ t.by }}</span></li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section id="met-club">
+  <div class="wrap">
+    <h2>My contribution to the MET Club</h2>
+    <div class="met">
+      <figure><img src="assets/photos/met-club-session.jpg" alt="Students in red MET Club caps sit in a classroom painted with clouds and weather instruments, seen from behind" width="1118" height="732"></figure>
+      <div><p class="big">{{ m.intro }}</p><p class="go">{% for b in m.buttons %}<a class="btn {% if forloop.first %}dark{% else %}mint{% endif %}" href="{{ b.url }}">{{ b.name }}</a>{% endfor %}</p></div>
+    </div>
+    <ul class="did">{% for c in m.contributions %}
+      <li class="rise"><svg class="ic"><use href="#i-{{ c.icon }}"/></svg><div><h3>{{ c.title }}</h3><p>{{ c.text }}</p>{% if c.link %}<a href="{{ c.link }}">{{ c.link_name }}</a>{% endif %}</div></li>{% endfor %}
+    </ul>
+    <h3 class="sub">Where the model has been published</h3>
+    <ul class="press">{% for x in m.published %}<li class="rise"><a href="{{ x.url }}"><b>{{ x.title }}</b><span>{{ x.by }}</span></a></li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section id="photos" class="bleed pale">
+  <div class="wrap"><h2>Photo gallery</h2><p class="lead">Moments from the field, training and events.</p></div>
+  <div class="strip big-pics" data-speed="-38" data-label="photos"><ul>{% for x in site.data.photos %}<li><figure><button class="shot"><img src="assets/photos/{{ x.file }}" alt="{{ x.caption | escape }}"></button><figcaption>{{ x.caption }}</figcaption></figure></li>{% endfor %}</ul></div>
+</section>
+
+<section id="contact" class="night">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="reach">
+      <div>
+        <p><a class="mail" href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+        <p class="social"><a href="mailto:{{ p.email }}" aria-label="Email" title="Email"><svg><use href="#b-mail"/></svg></a>{% for l in p.links %}<a href="{{ l.url }}" aria-label="{{ l.name }}" title="{{ l.name }}"><svg><use href="#b-{{ l.icon }}"/></svg></a>{% endfor %}</p>
+        <p class="go"><button class="btn mint" data-copy="{{ p.email }}">Copy email address</button></p>
+      </div>
+      <figure><iframe title="Map of {{ p.location }}" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox={{ p.map.lon | minus: 0.09 }}%2C{{ p.map.lat | minus: 0.055 }}%2C{{ p.map.lon | plus: 0.09 }}%2C{{ p.map.lat | plus: 0.055 }}&amp;layer=mapnik&amp;marker={{ p.map.lat }}%2C{{ p.map.lon }}"></iframe><figcaption>{{ p.location }}</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ p.name }}. Views are my own.</span><a href="#about">Back to top</a></div></footer>
+
+<dialog id="viewer" aria-label="Enlarged picture"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt=""><div><p></p><button id="prev" aria-label="Previous"><svg class="ic"><use href="#i-left"/></svg></button><button id="next" aria-label="Next"><svg class="ic"><use href="#i-right"/></svg></button><button id="close" aria-label="Close"><svg class="ic"><use href="#i-close"/></svg></button></div></dialog>
+<script src="assets/main.js"></script>
+</body>
+</html>

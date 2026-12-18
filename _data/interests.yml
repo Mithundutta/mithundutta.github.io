@@ -1,0 +1,19 @@
+# RESEARCH INTERESTS. icon can be: chart, book, people, pin, doc, bell, drop, sat, heart
+intro: I study how environmental change affects people’s lives, and how forecasts, satellite data and local knowledge can help communities act before a disaster.
+themes:
+  - icon: bell
+    title: Anticipatory action and early warning
+    text: Forecasts turned into triggers and warnings that lead to action, shaped with children, schools and communities.
+    terms: [Impact-based forecasting, Multi-hazard early warning, Forecast-based triggers, Child-centred resilience]
+  - icon: sat
+    title: Remote sensing and machine learning
+    text: Satellite data and models that show what is changing and what may come next.
+    terms: [Earth observation, Google Earth Engine, Time-series forecasting, Geospatial analysis]
+  - icon: drop
+    title: Water, climate and adaptation
+    text: Floods, rivers and salinity in a delta, and the policies that help people adapt.
+    terms: [Hydrology, Flood risk, Climate adaptation, Disaster risk policy]
+  - icon: heart
+    title: Climate, health and vulnerability
+    text: Who is most at risk from heat, air pollution and disasters, and how health systems can cope.
+    terms: [Public health, Heat and air quality, Risk and vulnerability assessment, Health systems]

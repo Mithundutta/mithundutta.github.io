@@ -1,0 +1,36 @@
+# MET CLUB
+intro: The MET Club is Bangladesh’s first school-based, child-centred weather club. Students observe the weather, read official forecasts and carry warnings home to their families.
+buttons:
+  - {name: Open the e-learning platform, url: "https://meteorologyclub.com/en"}
+  - {name: Play the online game, url: "https://game.meteorologyclub.com/"}
+
+# What you did. link and link_name are optional.
+contributions:
+  - title: Co-developed the model
+    icon: people
+    text: Shaped the club model with the Bangladesh Meteorological Department, with students reading forecasts and their uncertainty, writing bulletins and running mock evacuations.
+  - title: Piloted it for two years
+    icon: pin
+    text: Tested the child-centred model in schools in Gaibandha, Patuakhali and Chattogram with SKS Foundation, JAGO NARI, YPSA and RIMES.
+  - title: Developed e-learning content
+    icon: book
+    text: Worked on the module on anticipatory action and impact-based forecasting, including a chapter on triggers and thresholds.
+    link: https://meteorologyclub.com/en/anticipatory-action
+    link_name: See the course
+  - title: Created the MET Box
+    icon: heart
+    text: Adapted ten local games to teach early action for floods, cyclones, heat, lightning and earthquakes, each with its own guide.
+    link: https://meteorologyclub.com/en
+    link_name: See the ten games
+  - title: Wrote the evidence
+    icon: doc
+    text: Wrote the case studies featured in the Asian Development Bank’s climate report and prepared the case for the UNDRR and WMO global report.
+  - title: Helped take it national
+    icon: chart
+    text: Supported its scale-up with the Meteorological Department. The model is now in the Early Warnings for All roadmap and has national guidelines.
+
+published:
+  - {title: Global Status of Multi-Hazard Early Warning Systems 2026, by: UNDRR and WMO, url: "https://www.undrr.org/reports/global-status-mhews-2026"}
+  - {title: Asia-Pacific Climate Report 2026, by: Asian Development Bank, url: "https://www.adb.org/publications/asia-pacific-climate-report-2026"}
+  - {title: MET Club guidelines, by: Bangladesh Meteorological Department, url: "https://www.anticipation-hub.org/download/file-6305"}
+  - {title: Acting ahead of landslides and flash floods, by: Anticipation Hub, url: "https://www.anticipation-hub.org/news/partners-act-to-protect-communities-from-landslides-in-bangladesh"}

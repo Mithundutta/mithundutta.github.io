@@ -1,0 +1,50 @@
+# GRANTS AND FUNDING
+# managed: money in programmes you lead or manage
+managed:
+  - amount: €3 million
+    title: Multi-Hazard Anticipatory Action Programme
+    funder: German Federal Foreign Office (GFFO)
+    role: Lead of technical design
+    note: Floods, flash floods, cyclones and landslides, with SKS Foundation, YPSA, JAGO NARI and RIMES
+  - amount: US$1 million
+    title: Climate and health research portfolio
+    funder: Global Affairs Canada, USAID and the WHO Alliance
+    role: Daily management and Co-Investigator, icddr,b
+    note: Briefing papers and health facility vulnerability maps for decision-makers
+  - amount: US$500,000
+    title: Humanitarian Pooled Fund
+    funder: Save the Children
+    role: Manager
+    note: Trigger-based anticipatory action
+  - amount: US$500,000
+    title: Disaster risk and climate adaptation studies
+    funder: IFRC, Red Cross societies, CARE, CBM Global and iDE
+    role: Coordinator, CPE
+    note: Baselines, evaluations and programme design
+
+# won: grants and awards you received. Type the amount between the quotes and it shows on the site.
+won:
+  - year: 2025
+    title: Case Study Dissemination Stipend
+    funder: Global Forum on Humanitarian Health Research
+    url: https://insights.crdfglobal.org/gfh2r
+    amount: ""
+    note: Measured and mapped heatwave exposure from Earth observation data
+  - year: 2024
+    title: Humanitarian Wayfinders Grant
+    funder: NASA Lifelines
+    url: https://nasalifelines.org/programs/humanitarian-wayfinders/
+    amount: ""
+    note: Co-PI. Applied NASA Earth observation data to humanitarian decisions in Bangladesh
+  - year: 2022
+    title: Data Maturity Booster Grant
+    funder: Patrick J. McGovern Foundation
+    url: https://www.mcgovern.org/
+    amount: ""
+    note: Detected methane over Bangladesh with satellite data and machine learning
+  - year: 2018
+    title: Social Business Incubator Fund
+    funder: Blue Gold
+    url: https://sunfarm.netlify.app
+    amount: ""
+    note: Seed money for SunFarm, a social enterprise that makes sunflower oil with farmers on saline land

@@ -1,0 +1,5 @@
+# Site settings. GitHub builds the site from these files by itself.
+title: Mithun Dutta
+url: https://mithundutta.github.io
+baseurl: ""
+exclude: [README.md]

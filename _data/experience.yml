@@ -1,0 +1,85 @@
+# EXPERIENCE: one block per organisation, newest first
+# icon can be: chart, book, people, pin, doc, bell
+- place: Save the Children in Bangladesh
+  url: https://www.savethechildren.net/bangladesh
+  unit: Humanitarian, DRR and Climate
+  years: January 2025 to present
+  roles:
+    - {title: "Technical Specialist, Anticipatory Action", dates: November 2025 to present, now: true}
+    - {title: "Senior Officer, Knowledge Management", dates: January to October 2025}
+  work:
+    - title: Forecast-based triggers
+      icon: chart
+      points:
+        - Design flood triggers with the Bangladesh Meteorological Department (BMD) and the Flood Forecasting and Warning Centre (FFWC), combining deterministic and probabilistic forecasts with impact thresholds.
+        - Set up automatic weather stations and community flood alarms.
+        - Analysed decades of flood, cyclone, flash flood, erosion, cold wave and dengue records and built time-series forecasts of seasonal risk.
+    - title: Child-centred early warning
+      icon: bell
+      points:
+        - Design impact-based warnings that say what a hazard means for children, covering school disruption, safe access, protection in shelters, health and nutrition.
+        - Co-design warning messages and flood alarms with children, teachers, Union Disaster Management Committees and volunteers.
+    - title: Anticipatory action systems
+      icon: doc
+      points:
+        - Lead the technical design of the GFFO-funded multi-hazard programme.
+        - Draft Early Action Protocols, standard procedures and operational guidelines.
+        - Develop a decision system that puts children first in targeting, activation and the choice of early actions.
+    - title: Emergency activation
+      icon: pin
+      points:
+        - Coordinated early action and cash support for about 10,000 households with YPSA during the July 2026 flash floods in Chattogram, Rangamati and Khagrachari.
+    - title: Knowledge and evidence
+      icon: book
+      points:
+        - Wrote the MET Club case studies featured in the Asian Development Bank’s Asia-Pacific Climate Report 2026.
+        - Developed a risk communication strategy and the programme’s knowledge repository.
+    - title: Team and partnerships
+      icon: people
+      points:
+        - Lead a team of eight and mentored nine research fellows.
+        - Work with BMD, FFWC, BWDB, DDM, MoDMR, the Anticipatory Action Technical Working Group, BUET, Dhaka University, PSTU and Chittagong University.
+- place: International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b)
+  url: https://www.icddrb.org/
+  unit: Climate Change and Health Research Group
+  years: 2022 to 2024
+  roles:
+    - {title: Research Officer, dates: 2022 to 2024}
+  work:
+    - title: Research management
+      icon: doc
+      points:
+        - Ran the daily work and budgets of a climate and health portfolio of about USD 1 million.
+        - Produced briefing papers and health facility vulnerability maps as Co-Investigator.
+        - Drafted concept notes and supported Principal Investigators on methods, workplans and budgets.
+    - title: Earth Engine and data analysis
+      icon: chart
+      points:
+        - Built Google Earth Engine apps and contributed to the Climate Change and Health website (cch.icddrb.org).
+        - Carried out regression, time-series and machine-learning analysis.
+    - title: Training
+      icon: people
+      points:
+        - Trained urban development committees and community volunteers in health risk assessment.
+- place: Center for People and Environ (CPE)
+  url: https://cpe-bd.org/
+  unit: GIS and remote sensing
+  years: 2018 to 2022
+  roles:
+    - {title: "Research Officer, GIS and Remote Sensing", dates: 2018 to 2022}
+  work:
+    - title: Studies and evaluations
+      icon: doc
+      points:
+        - Coordinated disaster risk, climate adaptation and livelihood studies for IFRC, the British, Danish and American Red Cross, CARE Bangladesh, CBM Global and iDE.
+        - Managed assignments worth roughly USD 500,000 in total.
+    - title: Field data collection
+      icon: pin
+      points:
+        - Designed digital survey tools in KoboToolbox and SurveyCTO.
+        - Supervised research assistants and enumerators for surveys, focus groups and geospatial data collection.
+    - title: Mapping and proposals
+      icon: chart
+      points:
+        - Produced maps, tables and write-ups for reports.
+        - Helped the team leader write technical proposals.

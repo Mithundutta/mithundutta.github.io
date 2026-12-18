@@ -1,0 +1,10 @@
+# MAPS: put the picture in assets/maps, then add a line here
+- {file: map-health-risk.jpg, caption: "Health facility risk in coastal upazilas. icddr,b, 2023"}
+- {file: map-lst.jpg, caption: "Daytime land surface temperature, 2000 to 2022. icddr,b"}
+- {file: map-flood-2021.jpg, caption: "Flood extent in Kurigram and Gaibandha, 2021"}
+- {file: map-hot-days.jpg, caption: "Days above 35°C, 1970 to 2020"}
+- {file: map-temp-max.jpg, caption: "Annual maximum temperature, 1980 to 2020. icddr,b"}
+- {file: map-methane-2020.jpg, caption: "Average methane concentration, 2020. CPE"}
+- {file: map-flood-2017.jpg, caption: "Flood extent in Kurigram and Gaibandha, 2017"}
+- {file: map-temp-average.jpg, caption: "Annual average temperature, 1980 to 2020. icddr,b"}
+- {file: map-methane-2019.jpg, caption: "Average methane concentration, 2019. CPE"}
