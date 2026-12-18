@@ -1,41 +1,37 @@
 # PUBLICATIONS: newest first. type is article, chapter, conference, review or brief.
-# pic is a picture inside the assets folder. Leave out any line you do not need.
-- pic: cards/rising-sea.svg
-  type: chapter
+# A doi.org link shows as "DOI: ...". date is optional. Put <strong> around your own name.
+- type: article
+  year: 2026
+  date: 2 November
+  title: "Climate-resilient health systems barriers and challenges in Bangladesh: a systematic scoping review"
+  authors: Al Nahian, M., Ahmad, T., Ahmed, S., <strong>Dutta, M.</strong>, Fardousi, A., Rahman, M., Nahar, Q., Streatfield, P.K., Hanifi, S.M.A.
+  where: BMJ Public Health, 4(4), e004059. Open access
+  url: https://doi.org/10.1136/bmjph-2025-004059
+- type: chapter
   year: 2026
   title: "Navigating Sexual and Reproductive Health Challenges of Adolescents and Women: Health System Adaptations against a Rising Sea and Changing Climate in Coastal Regions of Bangladesh"
   authors: Al Nahian, M., Ahmad, T., <strong>Dutta, M.</strong>, Barman, P., Siddique, A.A., Streatfield, P.K.
   where: In Climate Crises and Public Health Challenges, Disaster Risk Reduction series, Springer, Singapore, pp. 383–401
   url: https://doi.org/10.1007/978-981-95-9709-3_16
-- pic: cards/health-review.svg
-  type: review
-  year: Under review
-  title: "Climate-resilient health systems: barriers and challenges in Bangladesh – a systematic scoping review"
-  authors: Nahian, M.A., Ahmad, T., Ahmed, S., <strong>Dutta, M.</strong>, et al.
-  where: BMJ Public Health
-- pic: cards/land-use.svg
-  type: article
+- type: article
   year: 2024
   title: "Dynamic assessment and prediction of land use alterations influence on ecosystem service value: A pathway to environmental sustainability"
   authors: Roy, S.K., Alam, M.T., Mojumder, P., Mondal, I., Kafy, A.-A., <strong>Dutta, M.</strong>, Ferdous, M.N., Al Mamun, M.A., Mahtab, S.B.
   where: Environmental and Sustainability Indicators, 21, 100319. Open access
   url: https://doi.org/10.1016/j.indic.2023.100319
-- pic: cards/rainwater.svg
-  type: conference
+- type: conference
   year: 2023
   title: Potential of Rainwater Harvesting in Reducing Surface Runoff from a Residential Area in Dhaka City
   authors: Kirtunia, R., <strong>Dutta, M.</strong>, Akther, A., Tori, F.T., Alam, S., Mondal, M.S.
   where: 7th International Conference on Engineering Research, Innovation and Education (ICERIE), Sylhet
   url: https://www.researchgate.net/publication/367118128_Potential_of_Rainwater_Harvesting_in_Reducing_Surface_Runoff_from_a_Residential_Area_in_Dhaka_City
-- pic: cards/padma.svg
-  type: conference
+- type: conference
   year: 2021
   title: Assessing Hydro-Morphological Changes in Lower Padma Considering Integrated Water Resources Management
   authors: <strong>Dutta, M.</strong>, et al.
   where: Presented at ICMCS 2021
   url: https://www.researchgate.net/publication/384504199_Assessing_Hydro-Morphological_Changes_in_Lower_Padma_Considering_Integrated_Water_Resources_Management
-- pic: cards/briefs.svg
-  type: brief
+- type: brief
   year: Briefs
   title: "Lightning: Death from Above. Heatwaves: The Silent Killer. Air Pollution: The Invisible Killer."
   authors: Initiative for Climate Change and Health, icddr,b

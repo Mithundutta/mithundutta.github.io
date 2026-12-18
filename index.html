@@ -32,6 +32,8 @@ layout: null
   <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11ZM9 14.500a3 3 0 0 0 3 3"/></symbol>
   <symbol id="i-sat" viewBox="0 0 24 24"><path d="m9 9 6 6M10.500 7.500l3-3 6 6-3 3a4.200 4.200 0 0 1-6-6ZM7.500 10.500l-3 3M4 17a3 3 0 0 0 3 3M4 13.500A6.500 6.500 0 0 0 10.500 20"/></symbol>
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20C6 15.500 3.500 12.500 3.500 9.200A4.300 4.300 0 0 1 12 7.500a4.300 4.300 0 0 1 8.500 1.700C20.500 12.500 18 15.500 12 20Z"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 1-4.500L16.500 4l3.500 3.500L8.500 19ZM14 6.500l3.500 3.500"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.500"/><path d="m8.500 13.500-1.500 7.500 5-2.700 5 2.700-1.500-7.500"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
   <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
@@ -51,7 +53,7 @@ layout: null
   <div class="wrap">
     <a class="brand" href="#about"><img src="{{ p.photo }}" alt="" width="702" height="878"><span>{{ p.name }}<small>{{ p.tagline }}</small></span></a>
     <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="ic"><use href="#i-menu"/></svg></button>
-    <nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#education">Education</a><a href="#grants">Grants</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#interests">Interests</a><a href="#maps">Maps</a><a href="#skills">Skills</a><a href="#met-club">MET Club</a><a href="#photos">Photos</a><a href="#contact">Contact</a></nav>
+    <nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#education">Education</a><a href="#grants">Grants</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#interests">Interests</a><a href="#maps">Maps</a><a href="#capabilities">Capabilities</a><a href="#met-club">MET Club</a><a href="#gallery">Gallery</a><a href="#references">References</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
@@ -74,7 +76,7 @@ layout: null
   <div class="wrap">
     <h2>Education</h2>
     <div class="two">{% for e in site.data.education %}
-      <article class="rise edu"><p class="soft">{{ e.years }}</p><h3>{{ e.degree }}</h3><p>{{ e.place }}</p><p class="soft">Thesis: <em>{{ e.thesis }}</em></p></article>{% endfor %}
+      <article class="rise edu"><p class="yrs">{{ e.years }}</p><h3>{{ e.place }}</h3><p class="deg">{{ e.degree }}</p><p class="soft">Thesis: <em>{{ e.thesis }}</em></p></article>{% endfor %}
     </div>
   </div>
 </section>
@@ -97,13 +99,12 @@ layout: null
   <div class="wrap">
     <h2>Professional experience</h2>{% for j in site.data.experience %}
     <article class="job rise">
-      <header><h3><a href="{{ j.url }}">{{ j.place }}</a></h3></header>
       <div class="in">
-        <p class="unit">{{ j.unit }}, {{ j.years }}</p>
+        <header><h3 class="unit"><a href="{{ j.url }}">{{ j.place }}</a></h3><span class="soft">{{ j.years }}</span></header>
         <ol class="path">{% for r in j.roles %}<li{% if r.now %} class="now"{% endif %}><b>{{ r.title }}</b><span>{{ r.dates }}</span>{% if r.now %}<em>Current role</em>{% endif %}</li>{% endfor %}</ol>
         <h4>Responsibilities</h4>
         <div class="acc">{% for w in j.work %}
-          <details><summary><svg class="ic"><use href="#i-{{ w.icon }}"/></svg><span>{{ w.title }}</span></summary><ul>{% for x in w.points %}<li>{{ x }}</li>{% endfor %}</ul></details>{% endfor %}
+          <details{% if w.open %} class="wide" open{% endif %}><summary><svg class="ic"><use href="#i-{{ w.icon }}"/></svg><span>{{ w.title }}</span></summary><ul>{% for x in w.points %}<li>{{ x }}</li>{% endfor %}</ul></details>{% endfor %}
         </div>
       </div>
     </article>{% endfor %}
@@ -123,11 +124,13 @@ layout: null
 <section id="publications" class="bleed pale">
   <div class="wrap">
     <h2>Publications</h2>
-    <div class="chips" data-for="publist" role="group" aria-label="Filter publications"><button data-f="all" aria-pressed="true">All</button><button data-f="article" aria-pressed="false">Journal articles</button><button data-f="chapter" aria-pressed="false">Book chapters</button><button data-f="conference" aria-pressed="false">Conference papers</button><button data-f="review" aria-pressed="false">Under review</button><button data-f="brief" aria-pressed="false">Briefs</button></div>
+    <div class="chips" data-for="publist" role="group" aria-label="Filter publications"><button data-f="all" aria-pressed="true">All</button><button data-f="article" aria-pressed="false">Journal articles</button><button data-f="chapter" aria-pressed="false">Book chapters</button><button data-f="conference" aria-pressed="false">Conference papers</button><button data-f="brief" aria-pressed="false">Briefs</button></div>
   </div>
-  <div class="strip cards papers" data-speed="-26" data-label="publications"><ul id="publist">{% for x in site.data.publications %}
-    <li data-type="{{ x.type }}"><article><img src="assets/{{ x.pic }}" alt=""><div><span class="tag">{{ x.year }}</span><h3>{{ x.title }}</h3><p>{{ x.authors }}</p><p class="soft">{{ x.where }}</p>{% if x.url %}<a href="{{ x.url }}">Read it</a>{% endif %}</div></article></li>{% endfor %}
+  <div class="strip papers" data-speed="-28" data-label="publications"><ul id="publist">{% for x in site.data.publications %}
+    <li data-type="{{ x.type }}"><article><p class="when"><b>{{ x.year }}</b>{% if x.date %}<span>{{ x.date }}</span>{% endif %}</p><div><p class="marks"><span class="tag">{% case x.type %}{% when "article" %}Journal article{% when "chapter" %}Book chapter{% when "conference" %}Conference paper{% when "review" %}Under review{% else %}Knowledge brief{% endcase %}</span></p><h3>{{ x.title }}</h3><p class="who">{{ x.authors }}</p><p class="soft">{{ x.where }}</p>{% if x.url %}<a class="doi" href="{{ x.url }}">{% if x.url contains "doi.org/" %}DOI: {{ x.url | remove: "https://doi.org/" }}{% else %}Read it online{% endif %}</a>{% endif %}</div></article></li>{% endfor %}
   </ul></div>
+  <div class="wrap"><h3 class="sub">Knowledge products</h3></div>
+  <div class="strip kp" data-speed="30" data-label="knowledge products"><ul>{% for x in site.data.knowledge %}<li><figure><button class="shot"><img src="assets/knowledge/{{ x.file }}" alt="{{ x.caption | escape }}"></button><figcaption>{% if x.url %}<a href="{{ x.url }}">{{ x.caption }}</a>{% else %}{{ x.caption }}{% endif %}</figcaption></figure></li>{% endfor %}</ul></div>
 </section>
 
 <section id="interests">
@@ -150,13 +153,16 @@ layout: null
   </div></div>
 </section>
 
-<section id="skills">
+<section id="capabilities">
   <div class="wrap">
-    <h2>Skills and training</h2>
-    <div class="two skills">{% for s in site.data.skills.skills %}
-      <article class="rise s{{ forloop.index }}"><header><svg class="ic"><use href="#i-{{ s.icon }}"/></svg><h3>{{ s.name }}</h3></header><ul>{% for x in s.items %}<li>{{ x }}</li>{% endfor %}</ul></article>{% endfor %}
+    <h2>Technical capabilities</h2>
+    <div class="caps">{% for s in site.data.capabilities.capabilities %}
+      <article class="rise"><header><svg class="ic"><use href="#i-{{ s.icon }}"/></svg><div><h3>{{ s.name }}</h3><p class="soft">{{ s.by }}</p></div></header><ul>{% for x in s.items %}<li><b>{{ x.title }}</b><span>{{ x.text }}</span></li>{% endfor %}</ul></article>{% endfor %}
     </div>
-    <ul class="two train">{% for t in site.data.skills.training %}<li class="rise"><b>{{ t.title }}</b><span class="soft">{{ t.by }}</span></li>{% endfor %}</ul>
+    <h3 class="sub">Training and certification</h3>
+    <ul class="train">{% for t in site.data.capabilities.training %}
+      <li class="rise"><svg class="ic"><use href="#i-award"/></svg><div>{% if t.date != "" %}<span class="tag">{{ t.date }}</span>{% endif %}<h4>{{ t.title }}</h4><p>{{ t.by }}</p><p class="soft">{{ t.kind }}</p>{% if t.certificate != "" %}<a href="{{ t.certificate }}">See the certificate</a>{% endif %}</div></li>{% endfor %}
+    </ul>
   </div>
 </section>
 
@@ -175,9 +181,23 @@ layout: null
   </div>
 </section>
 
-<section id="photos" class="bleed pale">
-  <div class="wrap"><h2>Photo gallery</h2><p class="lead">Moments from the field, training and events.</p></div>
-  <div class="strip big-pics" data-speed="-38" data-label="photos"><ul>{% for x in site.data.photos %}<li><figure><button class="shot"><img src="assets/photos/{{ x.file }}" alt="{{ x.caption | escape }}"></button><figcaption>{{ x.caption }}</figcaption></figure></li>{% endfor %}</ul></div>
+<section id="gallery" class="bleed pale">
+  <div class="wrap">
+    <h2>Field work and media gallery</h2>
+    <div class="chips" data-for="photolist" role="group" aria-label="Filter photos"><button data-f="all" aria-pressed="true">All photos</button><button data-f="field" aria-pressed="false">Field work</button><button data-f="talks" aria-pressed="false">Training and talks</button><button data-f="met" aria-pressed="false">MET Club</button><button data-f="meetings" aria-pressed="false">Meetings</button></div>
+  </div>
+  <div class="strip cards media" data-speed="-36" data-label="photos"><ul id="photolist">{% for x in site.data.photos %}
+    <li data-type="{{ x.group }}"><article><button class="shot"><img src="assets/photos/{{ x.file }}" alt="{{ x.title | escape }}. {{ x.caption | escape }}"></button><div><span class="tag">{% case x.group %}{% when "field" %}Field work{% when "talks" %}Training and talks{% when "met" %}MET Club{% else %}Meetings{% endcase %}</span><h3>{{ x.title }}</h3><p>{{ x.caption }}</p></div></article></li>{% endfor %}
+  </ul></div>
+</section>
+
+<section id="references">
+  <div class="wrap">
+    <h2>References</h2>
+    <ul class="refs">{% for r in site.data.references %}
+      <li class="rise">{% if r.photo != "" %}<img src="assets/photos/{{ r.photo }}" alt="{{ r.name }}">{% else %}<span class="face" aria-hidden="true">{% assign parts = r.name | remove: "Dr. " | split: " " %}{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>{% endif %}<div><h3>{{ r.name }}</h3><p class="deg">{{ r.role }}</p><p>{{ r.place }}</p><p>{{ r.org }}</p><p class="marks"><span class="tag">{{ r.kind }}</span><a href="{{ r.url }}">Profile</a></p></div></li>{% endfor %}
+    </ul>
+  </div>
 </section>
 
 <section id="contact" class="night">

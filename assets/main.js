@@ -45,7 +45,7 @@
   const show = i => {
     at = (i + set.length) % set.length;
     const im = $('img', set[at]); big.src = im.getAttribute('src'); big.alt = im.alt;
-    cap.textContent = $('figcaption', set[at].closest('figure')).textContent;
+    cap.textContent = ($('figcaption', set[at].closest('li')) || $('p', set[at].closest('li'))).textContent;
   };
   $('#prev').addEventListener('click', () => show(at - 1));
   $('#next').addEventListener('click', () => show(at + 1));

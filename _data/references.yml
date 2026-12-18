@@ -1,0 +1,15 @@
+# REFERENCES. To add a photo, upload it to assets/photos and write its name in photo, for example photo: sonia.jpg
+- name: Dr. Sonia Binte Murshed
+  role: Professor
+  place: Institute of Water and Flood Management (IWFM)
+  org: Bangladesh University of Engineering and Technology (BUET)
+  kind: Academic reference
+  photo: ""
+  url: https://iwfm.buet.ac.bd/site/faculty/sonia-binte-murshedon
+- name: Javed Meandad
+  role: Manager, Anticipatory Action
+  place: Humanitarian Sector
+  org: Save the Children in Bangladesh
+  kind: Professional reference
+  photo: ""
+  url: https://public.wmo.int/node/37960

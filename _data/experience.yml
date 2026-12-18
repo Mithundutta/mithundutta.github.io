@@ -1,13 +1,24 @@
 # EXPERIENCE: one block per organisation, newest first
-# icon can be: chart, book, people, pin, doc, bell
+# icon can be: chart, book, people, pin, doc, bell, pen
+# open: true keeps a box open and full width
 - place: Save the Children in Bangladesh
   url: https://www.savethechildren.net/bangladesh
-  unit: Humanitarian, DRR and Climate
   years: January 2025 to present
   roles:
     - {title: "Technical Specialist, Anticipatory Action", dates: November 2025 to present, now: true}
     - {title: "Senior Officer, Knowledge Management", dates: January to October 2025}
   work:
+    - title: Proposal development and design
+      icon: pen
+      open: true
+      points:
+        - "<b>German Federal Foreign Office (GFFO):</b> cost extension of the child-centred multi-hazard anticipatory action programme."
+        - "<b>Innovation Norway, Humanitarian Innovation Programme:</b> CoolWard, child-centred green solutions for urban heat risk in Dhaka’s informal settlements."
+        - "<b>Global EbA Fund:</b> ROOTS, mangrove palm (golpata) embankments and value chains on the coast of Patuakhali and Barguna."
+        - "<b>Munich Re Foundation, RISK Award:</b> From City Plans to Every Home, household early warning and early action in Chattogram’s informal settlements."
+        - "<b>Save the Children Humanitarian Fund:</b> El Niño-informed heat and health anticipatory action in Dhaka and Rajshahi."
+        - "<b>NetHope Connectivity+:</b> child-led risk monitoring and impact-based flood early warning in Gaibandha."
+        - "<b>Bangladesh Meteorological Department and MET Norway:</b> concept note to expand MET Clubs, weather stations and FARRM Schools."
     - title: Forecast-based triggers
       icon: chart
       points:
@@ -41,17 +52,21 @@
         - Work with BMD, FFWC, BWDB, DDM, MoDMR, the Anticipatory Action Technical Working Group, BUET, Dhaka University, PSTU and Chittagong University.
 - place: International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b)
   url: https://www.icddrb.org/
-  unit: Climate Change and Health Research Group
   years: 2022 to 2024
   roles:
     - {title: Research Officer, dates: 2022 to 2024}
   work:
+    - title: Proposal development and design
+      icon: pen
+      open: true
+      points:
+        - Drafted concept notes for climate and health research.
+        - Supported Principal Investigators on methods, workplans and budgets.
     - title: Research management
       icon: doc
       points:
         - Ran the daily work and budgets of a climate and health portfolio of about USD 1 million.
         - Produced briefing papers and health facility vulnerability maps as Co-Investigator.
-        - Drafted concept notes and supported Principal Investigators on methods, workplans and budgets.
     - title: Earth Engine and data analysis
       icon: chart
       points:
@@ -63,11 +78,16 @@
         - Trained urban development committees and community volunteers in health risk assessment.
 - place: Center for People and Environ (CPE)
   url: https://cpe-bd.org/
-  unit: GIS and remote sensing
   years: 2018 to 2022
   roles:
     - {title: "Research Officer, GIS and Remote Sensing", dates: 2018 to 2022}
   work:
+    - title: Proposal development and design
+      icon: pen
+      open: true
+      points:
+        - "Helped the team leader write technical proposals: approach, methodology, workplan and budget."
+        - Coordinated the design of a disability-inclusive disaster risk reduction programme in Khulna for CBM Global.
     - title: Studies and evaluations
       icon: doc
       points:
@@ -78,8 +98,7 @@
       points:
         - Designed digital survey tools in KoboToolbox and SurveyCTO.
         - Supervised research assistants and enumerators for surveys, focus groups and geospatial data collection.
-    - title: Mapping and proposals
+    - title: Mapping and reporting
       icon: chart
       points:
         - Produced maps, tables and write-ups for reports.
-        - Helped the team leader write technical proposals.

@@ -1,10 +1,12 @@
-# PHOTOS: put the picture in assets/photos, then add a line here
-- {file: field-boat.jpg, caption: Travelling by boat for field work}
-- {file: gee-talk-uiu.jpg, caption: Speaking on Google Earth Engine at United International University}
-- {file: field-discussion.jpg, caption: Group discussion with residents}
-- {file: met-club-stall.jpg, caption: Presenting the MET Club at an exhibition stall}
-- {file: safe-bootcamp.jpg, caption: "Social Anticipation and Forecast Enterprise Bootcamp, Dhaka, February 2026"}
-- {file: field-visit.jpg, caption: Field visit with the Save the Children team}
-- {file: training-barishal.jpg, caption: "Training on anticipatory action and early warning systems, Barishal"}
-- {file: met-club-launch.jpg, caption: Children’s paintings at the MET Club national launch}
-- {file: gffo-meeting.jpg, caption: "GFFO partner coordination meeting, April 2025"}
+# PHOTOS: put the picture in assets/photos, then add a line here.
+# group is field, talks, met or meetings
+- {file: field-boat.jpg, group: field, title: Field work by boat, caption: "Travelling by boat for field work"}
+- {file: gee-talk-uiu.jpg, group: talks, title: Google Earth Engine talk, caption: "Speaking at United International University"}
+- {file: met-club-stall.jpg, group: met, title: MET Club exhibition, caption: "Presenting the MET Club at an exhibition stall"}
+- {file: gffo-meeting.jpg, group: meetings, title: GFFO partner meeting, caption: "Partner coordination meeting, April 2025"}
+- {file: field-discussion.jpg, group: field, title: Group discussion, caption: "Group discussion with residents"}
+- {file: safe-bootcamp.jpg, group: talks, title: SAFE Bootcamp, caption: "Social Anticipation and Forecast Enterprise Bootcamp, Dhaka, February 2026"}
+- {file: met-club-launch.jpg, group: met, title: National launch, caption: "Children’s paintings at the MET Club national launch"}
+- {file: field-visit.jpg, group: field, title: Field visit, caption: "With the Save the Children team"}
+- {file: training-barishal.jpg, group: talks, title: Training in Barishal, caption: "Anticipatory action and early warning systems"}
+- {file: met-club-session.jpg, group: met, title: MET Club session, caption: "Students in a MET Club classroom"}

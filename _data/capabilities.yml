@@ -1,0 +1,39 @@
+# TECHNICAL CAPABILITIES AND TRAINING
+# icon can be: chart, book, people, pin, doc, bell, drop, sat, heart, pen, award
+capabilities:
+  - name: Early warning and forecasting
+    by: From forecast to message
+    icon: bell
+    items:
+      - {title: Early warning systems, text: "Multi-hazard, impact-based and child-centred warnings for floods, cyclones, landslides and heat."}
+      - {title: Weather forecasting, text: "Reading deterministic and probabilistic forecasts from BMD and FFWC, and time-series forecasts of seasonal risk."}
+      - {title: Trigger mechanism, text: "Forecast thresholds and Early Action Protocols that start action before a hazard arrives."}
+  - name: Community risk and communication
+    by: With children, schools and volunteers
+    icon: people
+    items:
+      - {title: Community-led risk monitoring, text: "MET Clubs and local volunteers who observe, record and report risk."}
+      - {title: Risk communication, text: "Warning messages and strategies shaped with the people who use them."}
+      - {title: Vulnerability assessment, text: "Livelihood, health facility and child-centred risk and vulnerability assessment."}
+  - name: Monitoring instruments
+    by: Set up in the field
+    icon: sat
+    items:
+      - {title: Automatic weather stations, text: "Installing AWS and monitoring local weather."}
+      - {title: Automatic flood alarms, text: "Community alarms that sound when water reaches the warning level."}
+  - name: Digital tools
+    by: Data, maps and models
+    icon: chart
+    items:
+      - {title: Remote sensing and GIS, text: "Google Earth Engine, ArcGIS Pro and QGIS."}
+      - {title: Analysis and machine learning, text: "Python and R."}
+      - {title: Digital data collection, text: "KoboToolbox and SurveyCTO."}
+
+# certificate is optional: a link to the certificate, or a file such as assets/cv/adpc.pdf
+training:
+  - {date: "2026", title: Impact-Based Forecasting and Warning Systems, by: "Asian Disaster Preparedness Center, AIT, Bangkok", kind: 3rd in-person course, certificate: ""}
+  - {date: "2024", title: Earth Observations for Humanitarian Applications, by: NASA ARSET, kind: Online training, certificate: ""}
+  - {date: "2023", title: Machine Learning in Weather and Climate, by: ECMWF and iFAB, kind: Online course, certificate: ""}
+  - {date: "2023", title: AI in Public Health, by: Child Health Research Foundation, kind: Training, certificate: ""}
+  - {date: "2020", title: GIS and Remote Sensing for Water Resources Management, by: "IWFM, BUET", kind: 3-credit course, certificate: ""}
+  - {date: "2023", title: Fundamentals of Machine Learning for Earth Science, by: NASA ARSET, kind: Online training, certificate: ""}
